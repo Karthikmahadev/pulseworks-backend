@@ -1,0 +1,11 @@
+import bcrypt from "bcrypt";
+const password = "hello123";
+
+async function hashPassword() {
+  const hashedPassword = await bcrypt.hash(password, 10);
+
+  console.log("Original Password:", password);
+  console.log("Hashed Password:", hashedPassword);
+}
+
+hashPassword();
